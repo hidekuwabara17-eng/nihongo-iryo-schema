@@ -1,0 +1,179 @@
+[
+  {
+    "id": "nl-alter-physio-amsterdam",
+    "name_ja": "Alter Physio & Acupuncture（アムステルダム本院）",
+    "name_en": "Alter Physio & Acupuncture (Amsterdam)",
+    "types": [
+      "physio",
+      "acupuncture"
+    ],
+    "professions": [
+      "physiotherapist",
+      "acupuncturist"
+    ],
+    "country": "NL",
+    "country_ja": "オランダ",
+    "region": "Noord-Holland",
+    "region_ja": "北ホラント",
+    "city": "Amsterdam",
+    "city_ja": "アムステルダム",
+    "address": "Arent Janszoon Ernststraat 665A, 1082 LG Amsterdam",
+    "phone": "+31 6 4006 6580",
+    "website": "https://www.alterphysio.com/ja",
+    "instagram": "https://www.instagram.com/alterphysioandacupuncture/",
+    "languages": [
+      "ja",
+      "nl",
+      "en"
+    ],
+    "language_support": "staff",
+    "notes_ja": "日本語対応の理学療法士（桑原秀和）。独立開業の資格を持つ鍼灸師が院内で施術。英語・オランダ語・日本語での施術は桑原によるもの。保険会社との契約はなく、払い戻しの可否は加入している保険による。フィジオの受診にGP（huisarts）の紹介状は不要。本院はアムステルダム南。",
+    "notes_en": "Japanese-speaking physiotherapist Hidekazu Kuwabara. Independent licensed acupuncturists practise on site. Treatment in English, Dutch and Japanese is provided by Kuwabara. The clinic has no contracts with insurers; partial reimbursement may be possible depending on the policy. No GP (huisarts) referral is needed for physiotherapy. Main clinic in Amsterdam Zuid.",
+    "source_name": "Alter Physio 公式サイト",
+    "source_url": "https://www.alterphysio.com/ja",
+    "last_checked": "2026-11-16",
+    "lat": 52.331917,
+    "lng": 4.873795,
+    "geo_precision": "address"
+  },
+  {
+    "id": "nl-japan-desk-amstelland",
+    "name_ja": "アムステルラント病院ジャパンデスク",
+    "name_en": "Japan Desk, Ziekenhuis Amstelland",
+    "types": [
+      "japan_desk"
+    ],
+    "professions": [
+      "interpreter"
+    ],
+    "country": "NL",
+    "country_ja": "オランダ",
+    "region": "Noord-Holland",
+    "region_ja": "北ホラント",
+    "city": "Amstelveen",
+    "city_ja": "アムステルフェーン",
+    "address": "Laan van de Helende Meesters 8, 1186 AM Amstelveen",
+    "phone": "020-755-7146",
+    "website": "https://japandesk-amstellandhospital.nl/ja/",
+    "languages": [
+      "ja",
+      "nl"
+    ],
+    "language_support": "staff",
+    "notes_ja": "アムステルラント病院内にある独立した非営利団体。アムステルラント病院で受診する日本人に、日本語での情報提供・案内を無料で行う。公式サイト掲載の開局は月〜木 9:00–12:00 / 13:00–16:00、金・土・日は休み。",
+    "notes_en": "Independent non-profit desk inside Ziekenhuis Amstelland. It offers free Japanese-language information and guidance to Japanese patients of the hospital. Official hours: Mon–Thu 9:00–12:00 and 13:00–16:00; closed Fri–Sun.",
+    "source_name": "ジャパンデスク公式サイト",
+    "source_url": "https://japandesk-amstellandhospital.nl/ja/",
+    "last_checked": "2026-11-16",
+    "lat": 52.2942,
+    "lng": 4.87415,
+    "geo_precision": "address"
+  },
+  {
+    "id": "th-bumrungrad",
+    "name_ja": "バムルンラード国際病院（日本語サービスカウンター）",
+    "name_en": "Bumrungrad International Hospital (Japanese service counter)",
+    "types": [
+      "hospital",
+      "japan_desk"
+    ],
+    "professions": [
+      "doctor",
+      "interpreter"
+    ],
+    "country": "TH",
+    "country_ja": "タイ",
+    "region": "Bangkok",
+    "region_ja": "バンコク",
+    "city": "Bangkok",
+    "city_ja": "バンコク",
+    "address": "33 Sukhumvit 3 (Soi Nana Nua), Wattana, Bangkok 10110",
+    "phone": "+66 2 011 3388（24時間日本語） / +66 2 066 8888（代表）",
+    "website": "https://www.bumrungrad.com/jp/international-patient-center",
+    "instagram": "https://www.instagram.com/bumrungrad_international/",
+    "languages": [
+      "ja",
+      "en",
+      "th"
+    ],
+    "language_support": "both",
+    "notes_ja": "公式日本語ページで、日本語サービスカウンター（新館10階、7:00-18:00、年中無休）と24時間日本語電話、日本語対応可能医師、医療通訳を案内。救急は本館1階（02-011-5222、タイ語・英語）。",
+    "notes_en": "Official Japanese pages describe a Japanese service counter (Building 2, 10th floor, 7:00–18:00 daily), a 24-hour Japanese phone line, Japanese-speaking doctors and medical interpreters. Emergency is on the 1st floor of the main building (02-011-5222, Thai/English).",
+    "source_name": "バムルンラード国際病院 公式（日本語・国際患者）",
+    "source_url": "https://www.bumrungrad.com/jp/international-patient-center",
+    "last_checked": "2026-11-14",
+    "lat": 13.745568,
+    "lng": 100.553667,
+    "geo_precision": "address"
+  },
+  {
+    "id": "us-mount-sinai-manhattan",
+    "name_ja": "Mount Sinai Doctors — Japanese Medical Practice（マンハッタン）",
+    "name_en": "Mount Sinai Doctors — Japanese Medical Practice (Manhattan)",
+    "types": [
+      "doctor"
+    ],
+    "professions": [
+      "doctor"
+    ],
+    "country": "US",
+    "country_ja": "アメリカ",
+    "region": "New York",
+    "region_ja": "ニューヨーク州",
+    "city": "New York",
+    "city_ja": "ニューヨーク",
+    "address": "55 East 34th Street, 2nd Floor, New York, NY 10016",
+    "phone": "212-889-2119",
+    "website": "https://www.mountsinai.org/locations/msd-japanese-medical-practice",
+    "languages": [
+      "ja",
+      "en"
+    ],
+    "language_support": "staff",
+    "notes_ja": "マウントサイナイ・ヘルスシステム運営。公式サイトによると事務スタッフは英日バイリンガル。マンハッタン院は18歳以上。内科・プライマリケア、人間ドック、予防接種など。",
+    "notes_en": "Operated by the Mount Sinai Health System. Official site: office staff are bilingual in English and Japanese. Manhattan office is for patients 18+. Primary care, corporate physicals, immunisations and more.",
+    "source_name": "Mount Sinai 公式サイト",
+    "source_url": "https://www.mountsinai.org/locations/msd-japanese-medical-practice",
+    "last_checked": "2026-11-14",
+    "lat": 40.747548,
+    "lng": -73.981772,
+    "geo_precision": "address"
+  },
+  {
+    "id": "sg-japan-green-paragon",
+    "name_ja": "ジャパングリーンクリニック（パラゴン）",
+    "name_en": "Japan Green Clinic (Paragon)",
+    "types": [
+      "doctor",
+      "physio",
+      "pharmacy"
+    ],
+    "professions": [
+      "doctor",
+      "physiotherapist",
+      "pharmacist"
+    ],
+    "country": "SG",
+    "country_ja": "シンガポール",
+    "region": "Central",
+    "region_ja": "中心部",
+    "city": "Singapore",
+    "city_ja": "シンガポール",
+    "address": "290 Orchard Road #10-01 Paragon, Singapore 238859",
+    "phone": "+65 6734 8871",
+    "website": "https://www.japan-green.com.sg/about/general/",
+    "languages": [
+      "ja",
+      "en"
+    ],
+    "language_support": "staff",
+    "notes_ja": "日本人スタッフ30名が在籍する総合クリニック（公式総合案内）。内科、外科、整形外科、小児科、婦人科、眼科、耳鼻咽喉科、予防接種、健康診断、理学療法。院内薬局あり。同じ場所にJGHデンタルクリニック。",
+    "notes_en": "Comprehensive clinic with 30 Japanese staff (official overview). Internal medicine, surgery, orthopaedics, paediatrics, gynaecology, ophthalmology, ENT, vaccinations, health checks and physiotherapy, plus an in-house pharmacy. JGH Dental Clinic is at the same address.",
+    "source_name": "ジャパングリーンクリニック公式サイト",
+    "source_url": "https://www.japan-green.com.sg/about/general/",
+    "last_checked": "2026-11-14",
+    "lat": 1.303737,
+    "lng": 103.83552,
+    "geo_precision": "address"
+  }
+]
