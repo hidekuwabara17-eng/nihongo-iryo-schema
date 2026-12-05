@@ -1,0 +1,15 @@
+# Local and secrets — never commit these
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials.json
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.vercel/
+*.log
